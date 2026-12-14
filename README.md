@@ -1,1 +1,1 @@
-# Seminar-G2
+# Activity 1 - MAKE THE SCHEDULE
